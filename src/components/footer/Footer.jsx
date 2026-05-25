@@ -371,7 +371,7 @@ export const Footer = () => {
                 <div className="text-center md:text-left">
                   <p className="text-xs text-gray-400">Visit Us</p>
                   <p className="text-sm font-medium">
-                    123 Food Street, Kigali, Rwanda
+                    KK 445 st, Kigali, Rwanda
                   </p>
                 </div>
               </div>
@@ -381,7 +381,7 @@ export const Footer = () => {
                 </div>
                 <div className="text-center md:text-left">
                   <p className="text-xs text-gray-400">Call Us</p>
-                  <p className="text-sm font-medium">+250 788 123 456</p>
+                  <p className="text-sm font-medium">+250 785 036 368</p>
                 </div>
               </div>
               <div className="flex items-center justify-center gap-3">
@@ -390,7 +390,7 @@ export const Footer = () => {
                 </div>
                 <div className="text-center md:text-left">
                   <p className="text-xs text-gray-400">Email Us</p>
-                  <p className="text-sm font-medium">hello@nutriscan.ai</p>
+                  <p className="text-sm font-medium">nutriscan@ai.com</p>
                 </div>
               </div>
             </div>
