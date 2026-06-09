@@ -25,11 +25,11 @@ export const Slider = ({ items = [], autoPlay = true, interval = 5000 }) => {
   const defaultItems = [
     {
       id: 1,
-      name: "Isombe ya Nyama",
+      name: "Mixed Dish",
       category: "Traditional Rwandan Dish",
       price: "2,800 RWF",
       image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&h=600&fit=crop",
-      description: "Traditional cassava leaf stew with beef, coconut milk, and authentic African spices",
+      description: "A single culinary preparation that combines multiple distinct food groups into one cohesive meal.",
     },
     {
       id: 2,
